@@ -8,7 +8,7 @@ I am passionate about Artificial Intelligence, Web Development, and building pra
 
 <p align="center">
   <a href="https://euphonious-ganache-405e58.netlify.app">
-    <img src="https://img.shields.io/badge/🌐_EXPLORE_MY_PORTFOLIO-Visit_My_Website-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit My Portfolio"/>
+    <img src="https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-Explore_My_Work-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit My Portfolio"/>
   </a>
 </p>
 
@@ -90,14 +90,17 @@ An AI-powered platform connecting artisans with buyers through intelligent craft
 
 ## 💼 Internships
 
-- **Google AI-ML Virtual Internship – Cohort 13**  
-  Acquired practical knowledge of AI and Machine Learning concepts.
+**Google AI-ML Virtual Internship – Cohort 13**
 
-- **AWS Data Engineering Virtual Internship – Cohort 14**  
-  Learned cloud-based data engineering and AWS fundamentals.
+- Acquired practical knowledge of AI and Machine Learning concepts.
 
-- **ServiceNow Virtual Internship – SmartBridge**  
-  Completed training in ServiceNow fundamentals, Agentic AI, Flow Designer, Automated Test Framework (ATF), reporting, and CSA exam preparation.
+**AWS Data Engineering Virtual Internship – Cohort 14**
+
+- Learned cloud-based data engineering and AWS fundamentals.
+
+**ServiceNow Virtual Internship – SmartBridge**
+
+- Completed training in ServiceNow fundamentals, Agentic AI, Flow Designer, Automated Test Framework (ATF), reporting, and CSA exam preparation.
 
 ---
 
@@ -107,41 +110,15 @@ An AI-powered platform connecting artisans with buyers through intelligent craft
 
 ---
 
-## ⭐ Popular Repositories
-
-<p align="center">
-  <a href="https://github.com/Puja622007/AI-Career-Platform">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Puja622007&repo=AI-Career-Platform&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
-
----
-
-## 📈 Contributions in the Last Year
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Puja622007&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Graph"/>
-</p>
-
----
-
-## 📅 Contribution Activity
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Puja622007&theme=tokyonight" width="100%" alt="GitHub Contribution Activity"/>
-</p>
-
----
-
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Puja622007&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Puja622007&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Puja622007&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Puja622007&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Puja622007&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=Puja622007&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 ---
@@ -150,23 +127,25 @@ An AI-powered platform connecting artisans with buyers through intelligent craft
 
 <p align="center">
   <a href="https://euphonious-ganache-405e58.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-Explore_My_Work-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/puja-jakkapu-015b9132a">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/Puja622007">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://leetcode.com/u/JakkapuPujaSri/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" alt="LeetCode"/>
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
   </a>
   <a href="https://www.hackerrank.com/profile/24A31A0515">
-    <img src="https://img.shields.io/badge/HackerRank-Profile-green?style=for-the-badge&logo=hackerrank" alt="HackerRank"/>
+    <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
   </a>
 </p>
 
-📧 **Email:** [pujajakkapu@gmail.com](mailto:pujajakkapu@gmail.com)
+<p align="center">
+  📧 <b>Email:</b> <a href="mailto:pujajakkapu@gmail.com">pujajakkapu@gmail.com</a>
+</p>
 
 ---
 
