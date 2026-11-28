@@ -141,17 +141,6 @@ An AI-powered platform connecting artisans with buyers through intelligent craft
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Puja622007&theme=tokyonight&hide_border=true" />
-</p>
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Puja622007&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Puja622007&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Puja622007&theme=tokyonight&hide_border=true"/>
 </p>
 
