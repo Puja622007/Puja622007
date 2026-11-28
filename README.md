@@ -107,6 +107,43 @@ An AI-powered platform connecting artisans with buyers through intelligent craft
 
 ---
 
+## ⭐ Popular Repositories
+
+<p align="center">
+  <a href="https://github.com/Puja622007/AI-Career-Platform">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Puja622007&repo=AI-Career-Platform&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
+
+---
+
+## 📈 Contributions in the Last Year
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Puja622007&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Graph"/>
+</p>
+
+---
+
+## 📅 Contribution Activity
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Puja622007&theme=tokyonight" width="100%" alt="GitHub Contribution Activity"/>
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Puja622007&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Puja622007&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Puja622007&theme=tokyonight&hide_border=true" />
+</p>
+
 ## 📊 GitHub Statistics
 
 <p align="center">
